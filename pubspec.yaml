@@ -1,0 +1,38 @@
+name: flutter_application_1
+description: "A new Flutter project."
+
+# Evita publicación accidental a pub.dev
+publish_to: 'none'
+
+# Versión del proyecto
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP para consumir APIs públicas
+  http: ^1.2.2
+
+  # Variables de entorno (.env)
+  flutter_dotenv: ^6.0.0
+
+  # Iconos estilo iOS
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Archivos .env para QA y PROD
+  assets:
+    - .env.qa
+    - .env.prod
